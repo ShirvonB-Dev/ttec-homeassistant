@@ -1,0 +1,53 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Sign in to T&TEC",
+        "description": "Use the email and password for your T&TEC customer portal account (portal.ttec.co.tt). Google, Apple and Microsoft sign-in are not supported.",
+        "data": {
+          "email": "Email",
+          "password": "Password"
+        }
+      },
+      "two_factor": {
+        "title": "Verification code",
+        "description": "T&TEC sent a verification code to {email}. Enter it below.",
+        "data": {
+          "code": "Verification code"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Sign in to T&TEC again",
+        "description": "T&TEC needs you to sign in again as {email}. If it asks for a verification code, you'll be prompted next.",
+        "data": {
+          "password": "Password"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "Email or password was not accepted.",
+      "invalid_code": "That verification code was not accepted. Check the latest email from T&TEC and try again.",
+      "cannot_connect": "Could not reach T&TEC. Try again later.",
+      "unknown": "Unexpected error. Check the Home Assistant log."
+    },
+    "abort": {
+      "already_configured": "This T&TEC login is already set up.",
+      "reauth_successful": "Signed in again successfully.",
+      "reauth_failed": "Could not find the entry to update.",
+      "no_usage_accounts": "Signed in, but none of the linked accounts has Energy Usage available in the T&TEC portal."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "latest_daily_usage": { "name": "Latest daily usage" },
+      "latest_reading_date": { "name": "Latest reading date" },
+      "rolling_daily_average": { "name": "Rolling daily average" },
+      "last_bill_total": { "name": "Last bill total" },
+      "last_bill_energy_cost": { "name": "Last bill energy cost" },
+      "last_bill_usage": { "name": "Last bill usage" },
+      "last_bill_date": { "name": "Last bill date" },
+      "last_bill_days": { "name": "Last bill days of service" },
+      "energy_price": { "name": "Energy price" }
+    }
+  }
+}
